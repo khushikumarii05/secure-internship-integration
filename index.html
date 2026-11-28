@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore internships and submit a secure application.">
+  <title>Launchpad — Internship opportunities</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">launchpad<span>.</span></a>
+    <a class="top-link" href="#opportunities">Explore roles <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> YOUR NEXT CHAPTER STARTS HERE</p>
+        <h1>Make room for<br><em>what’s next.</em></h1>
+        <p class="intro">Real-world experience starts with one application. Find a role that helps you learn, grow and get going.</p>
+        <a class="primary-link" href="#opportunities">Explore opportunities <span>↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun"></div><div class="orbit"></div>
+        <div class="note note-back"><small>YOUR NEXT MOVE</small><b>Start<br>somewhere.</b></div>
+        <div class="note note-front"><small>GOOD THINGS AHEAD</small><b>Make it<br>happen.</b><span>✳</span></div>
+        <div class="sticker">LEARN BY<br>DOING ✦</div>
+      </div>
+    </section>
+
+    <section class="board" id="opportunities">
+      <div class="section-head">
+        <div><p class="eyebrow">THE OPPORTUNITY BOARD</p><h2>Find your <em>fit.</em></h2></div>
+        <p>Curious minds welcome.<br>Experience starts here.</p>
+      </div>
+      <div class="filters">
+        <label class="search-field">Search roles
+          <input id="searchInput" type="search" placeholder="Role, company or keyword" autocomplete="off">
+        </label>
+        <label>Domain
+          <select id="domainFilter">
+            <option value="">All domains</option>
+            <option>Technology</option><option>Design</option><option>Data</option><option>Marketing</option><option>Business</option>
+          </select>
+        </label>
+      </div>
+      <p id="listStatus" class="status" role="status" aria-live="polite">Loading opportunities…</p>
+      <div id="internshipList" class="cards" aria-live="polite"></div>
+      <div id="emptyState" class="message" hidden><b>No opportunities found.</b><p>Try another search or domain.</p></div>
+      <div id="loadError" class="message error" hidden><b>We couldn’t load opportunities.</b><p>Check your connection and try again.</p><button id="retryButton" class="secondary" type="button">Try again</button></div>
+    </section>
+
+    <section class="apply-section" id="apply">
+      <div class="apply-intro">
+        <p class="eyebrow">TAKE THE FIRST STEP</p>
+        <h2>Ready to<br><em>apply?</em></h2>
+        <p>Choose an opportunity and tell us a little about yourself. Your application is checked securely before it is saved.</p>
+        <div class="privacy-note"><span>✓</span> Your details are sent securely to the application API.</div>
+      </div>
+      <form id="applicationForm" class="application-form" novalidate>
+        <h3>Application form</h3>
+        <p class="form-subtitle">Fields marked * are required.</p>
+        <label>Internship *
+          <select id="internshipId" name="internshipId" required>
+            <option value="">Select an opportunity</option>
+          </select>
+          <small class="field-error" data-error="internshipId"></small>
+        </label>
+        <div class="two-col">
+          <label>Full name *
+            <input name="fullName" id="fullName" required minlength="2" maxlength="80" autocomplete="name" placeholder="Your name">
+            <small class="field-error" data-error="fullName"></small>
+          </label>
+          <label>Email address *
+            <input name="email" id="email" type="email" required maxlength="254" autocomplete="email" placeholder="you@example.com">
+            <small class="field-error" data-error="email"></small>
+          </label>
+        </div>
+        <div class="two-col">
+          <label>Phone number *
+            <input name="phone" id="phone" required maxlength="20" autocomplete="tel" placeholder="+91 98765 43210">
+            <small class="field-error" data-error="phone"></small>
+          </label>
+          <label>Education *
+            <input name="education" id="education" required maxlength="120" placeholder="e.g. B.Tech, Computer Science">
+            <small class="field-error" data-error="education"></small>
+          </label>
+        </div>
+        <label>Why are you interested? *
+          <textarea name="coverNote" id="coverNote" required minlength="20" maxlength="1000" rows="4" placeholder="Tell us what interests you about this opportunity (20–1000 characters)."></textarea>
+          <small class="field-error" data-error="coverNote"></small>
+        </label>
+        <button class="submit-button" id="submitButton" type="submit">Submit application <span>↗</span></button>
+        <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer><a class="brand" href="/">launchpad<span>.</span></a><span>Made for the next generation of doers.</span><span>© 2026</span></footer>
+</body>
+</html>

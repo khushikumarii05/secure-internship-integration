@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "title": "Frontend Developer Intern",
+    "company": "Pixel & Pine",
+    "domain": "Technology",
+    "location": "Remote",
+    "duration": "3 months",
+    "stipend": 12000,
+    "description": "Build accessible web experiences with a small product team.",
+    "status": "open"
+  },
+  {
+    "id": 2,
+    "title": "UI/UX Design Intern",
+    "company": "Goodkind Studio",
+    "domain": "Design",
+    "location": "Bengaluru, India",
+    "duration": "2\u20133 months",
+    "stipend": 10000,
+    "description": "Turn research and ideas into clear digital experiences.",
+    "status": "open"
+  },
+  {
+    "id": 3,
+    "title": "Data Analyst Intern",
+    "company": "Northstar Labs",
+    "domain": "Data",
+    "location": "Remote",
+    "duration": "6 months",
+    "stipend": 15000,
+    "description": "Explore datasets and communicate useful insights.",
+    "status": "open"
+  },
+  {
+    "id": 4,
+    "title": "Social Media Intern",
+    "company": "Sunday Social",
+    "domain": "Marketing",
+    "location": "Delhi, India",
+    "duration": "3 months",
+    "stipend": 8000,
+    "description": "Create content and help grow an online community.",
+    "status": "open"
+  },
+  {
+    "id": 5,
+    "title": "Business Development Intern",
+    "company": "Common Ground",
+    "domain": "Business",
+    "location": "Pune, India",
+    "duration": "4 months",
+    "stipend": 10000,
+    "description": "Support partnerships and learn how early-stage teams grow.",
+    "status": "open"
+  },
+  {
+    "id": 6,
+    "title": "Software Engineering Intern",
+    "company": "Orbit Works",
+    "domain": "Technology",
+    "location": "Hyderabad, India",
+    "duration": "6 months",
+    "stipend": 18000,
+    "description": "Work with engineers to improve product features.",
+    "status": "open"
+  }
+]
